@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Formação em Ballet Clássico Online · Método Ballet Online por Le Sartori</title>
+<meta name="description" content="Um ano de formação em ballet clássico para mulheres adultas, 100% online, com acompanhamento da Prof. Le Sartori. Turma 2027: aula inaugural ao vivo em 21/12 às 20h.">
+<meta property="og:title" content="Comece 2027 realizando um sonho antigo · Formação em Ballet Clássico Online">
+<meta property="og:description" content="Formação anual em ballet clássico para mulheres adultas, 100% online, com acompanhamento. Aula inaugural ao vivo 21/12 às 20h.">
+<meta property="og:image" content="https://lh3.googleusercontent.com/d/1S5gtAciPMv22_18uPe7_K_CHGfpxSd1d">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cinzel:wght@400;500&family=Jost:wght@300;400;500&display=swap">
+
+<style>
+/* Layout: Palais Garnier — velvet stage acts alternating with ivory programme pages; gold hairlines as proscenium */
+:root{
+  --velvet:#3e0b18; --velvet-2:#2a0710; --ink:#17100f; --ivory:#f4ede2; --paper:#ebe2d3;
+  --gold:#b8955c; --gold-soft:#d8bf92; --text:#2b2220; --muted:#6f625b; --on-dark:#efe4d4; --on-dark-muted:#c7b6a3;
+  --display:"Cormorant Garamond", "Garamond", "Times New Roman", serif;
+  --caps:"Cinzel", "Trajan Pro", "Times New Roman", serif;
+  --body:"Jost", "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+*{box-sizing:border-box}
+body{background:var(--ivory);color:var(--text);font-family:var(--body);font-weight:300;font-size:17px;line-height:1.65}
+img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(20px, env(safe-area-inset-left, 0px));padding-right:max(20px, env(safe-area-inset-right, 0px))}
+.narrow{max-width:720px}
+.eyebrow{font-family:var(--caps);font-size:.78rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.1rem,4.6vw,3.4rem)}
+h2 em,h1 em{font-style:italic;font-weight:400;color:var(--gold)}
+p{margin:0}
+.rule{display:flex;align-items:center;gap:14px;color:var(--gold);margin:22px 0}
+.rule::before,.rule::after{content:"";height:1px;background:currentColor;flex:1;opacity:.55}
+.rule span{font-family:var(--caps);font-size:.8rem;letter-spacing:.3em}
+.btn{display:inline-flex;flex-direction:column;align-items:center;gap:2px;background:var(--gold);color:var(--ink);text-decoration:none;font-family:var(--caps);letter-spacing:.18em;font-size:.86rem;padding:18px 34px;border:1px solid var(--gold);transition:background .25s,color .25s}
+.btn small{font-family:var(--body);letter-spacing:.02em;font-size:.78rem;text-transform:none;opacity:.8}
+.btn:hover,.btn:focus-visible{background:transparent;color:var(--gold-soft);outline:none}
+.btn.ghost{background:transparent;color:var(--gold-soft)}
+.btn.ghost:hover{background:var(--gold);color:var(--ink)}
+section{padding-block:clamp(64px,9vw,120px)}
+.dark{background:var(--velvet);color:var(--on-dark)}
+.dark .muted{color:var(--on-dark-muted)}
+.muted{color:var(--muted)}
+
+/* HERO */
+.hero{position:relative;background:var(--ink);color:var(--on-dark);overflow:hidden}
+.hero .bg{position:absolute;inset:0;background:url(https://lh3.googleusercontent.com/d/1S5gtAciPMv22_18uPe7_K_CHGfpxSd1d) center 35%/cover no-repeat}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,16,15,.94) 0%,rgba(23,16,15,.82) 42%,rgba(42,7,16,.35) 100%)}
+.hero .wrap{position:relative;padding-block:clamp(56px,8vw,110px)}
+.hero .frame{border-left:1px solid var(--gold);padding-left:clamp(18px,3vw,40px);max-width:640px}
+.hero h1{font-size:clamp(2.6rem,6.4vw,5rem);margin:18px 0 22px}
+.hero .lede{font-size:1.12rem;color:var(--on-dark-muted);max-width:52ch}
+.hero .facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin:30px 0 36px;font-family:var(--caps);font-size:.74rem;letter-spacing:.2em;color:var(--gold-soft)}
+.hero .facts span::before{content:"◆";font-size:.5rem;margin-right:10px;vertical-align:middle;color:var(--gold)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+
+/* ANO, NÃO CURSO */
+.year{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,6vw,80px);align-items:center}
+.year .copy{display:grid;gap:18px;min-width:0}
+.year .copy p{font-size:1.08rem}
+.calendar{background:var(--paper);border:1px solid rgba(184,149,92,.45);padding:28px 26px}
+.calendar .head{display:flex;justify-content:space-between;font-family:var(--caps);font-size:.72rem;letter-spacing:.22em;color:var(--muted);margin-bottom:14px}
+.months{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.m{border-top:1px solid rgba(184,149,92,.6);padding-top:8px;font-family:var(--caps);font-size:.72rem;letter-spacing:.12em;color:var(--text)}
+.m i{display:flex;gap:4px;margin-top:8px}
+.m i b{width:9px;height:9px;border-radius:50%;background:var(--velvet)}
+.legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:.86rem;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend b{width:9px;height:9px;border-radius:50%;background:var(--velvet);display:inline-block}
+
+/* PROGRAMA */
+.programme-head{display:grid;gap:14px;max-width:640px;margin-bottom:44px}
+.programme{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}
+.item{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:22px 0;border-top:1px solid rgba(184,149,92,.35)}
+.item .n{font-family:var(--display);font-style:italic;font-size:1.7rem;color:var(--gold);line-height:1}
+.item h3{font-size:1.45rem;margin-bottom:6px}
+.item p{font-size:.98rem;color:var(--on-dark-muted)}
+
+/* GALERIA */
+.gallery{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:12px}
+.gallery figure{margin:0;overflow:hidden;background:var(--paper)}
+.gallery img{width:100%;height:100%;object-fit:cover}
+.gallery .tall{grid-row:span 2}
+.gallery figcaption{font-family:var(--caps);font-size:.68rem;letter-spacing:.2em;color:var(--muted);padding:10px 2px 0;background:var(--ivory)}
+
+/* PONTAS & PALCO */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,70px);align-items:center}
+.split .img{aspect-ratio:4/5;overflow:hidden;max-width:100%}
+.split .img img{width:100%;height:100%;object-fit:cover}
+.split .copy{display:grid;gap:16px;min-width:0}
+.stage{position:relative;background:var(--ink);color:var(--on-dark)}
+.stage img{width:100%;height:clamp(260px,46vw,520px);object-fit:cover;opacity:.75}
+.stage .cap{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(0deg,rgba(23,16,15,.95),rgba(23,16,15,0))}
+.stage .cap .wrap{padding-block:60px 40px;display:grid;gap:10px}
+.stage h2{max-width:20ch}
+
+/* PROFESSORA */
+.prof{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,6vw,80px);align-items:center}
+.prof .portrait{position:relative;max-width:100%}
+.prof .portrait img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.prof .portrait::after{content:"";position:absolute;inset:14px;border:1px solid rgba(216,191,146,.7);pointer-events:none}
+.prof .copy{display:grid;gap:18px;min-width:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:8px}
+.stats div{border-top:1px solid var(--gold);padding-top:12px}
+.stats b{display:block;font-family:var(--display);font-size:2.6rem;font-weight:500;line-height:1;color:var(--velvet)}
+.stats span{font-size:.86rem;color:var(--muted)}
+
+/* PARA QUEM */
+.for{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.for div{padding-top:18px;border-top:1px solid var(--gold);display:grid;gap:8px}
+.for h3{font-size:1.4rem}
+
+/* INVESTIMENTO */
+.invest{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,70px);align-items:start}
+.ticket{border:1px solid var(--gold);padding:clamp(26px,4vw,44px);text-align:center;display:grid;gap:14px;position:relative;background:var(--velvet-2)}
+.ticket::before{content:"";position:absolute;inset:7px;border:1px solid rgba(184,149,92,.35);pointer-events:none}
+.ticket .de{color:var(--on-dark-muted);text-decoration:line-through;font-size:.95rem}
+.ticket .price{font-family:var(--display);font-size:clamp(3.4rem,8vw,4.6rem);line-height:1;color:var(--gold-soft)}
+.ticket .price small{font-size:1.2rem;color:var(--on-dark-muted);font-style:italic}
+.ticket .vista{color:var(--on-dark-muted);font-size:.95rem}
+.ticket .day{font-family:var(--caps);font-size:.72rem;letter-spacing:.2em;color:var(--gold)}
+.ticket .btn{justify-self:center;margin-top:8px}
+.ticket .safe{font-size:.82rem;color:var(--on-dark-muted)}
+.stack{display:grid;gap:0}
+.stack li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid rgba(216,191,146,.22);font-size:.98rem}
+.stack li span:last-child{font-family:var(--caps);font-size:.7rem;letter-spacing:.16em;color:var(--gold);white-space:nowrap}
+.stack ul{list-style:none;margin:16px 0 0;padding:0}
+
+/* GARANTIA + FAQ */
+.guar{display:flex;gap:26px;align-items:center;border:1px solid rgba(184,149,92,.5);padding:28px;margin-bottom:56px}
+.seal{flex:0 0 auto;width:96px;height:96px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;text-align:center;font-family:var(--caps);font-size:.62rem;letter-spacing:.14em;color:var(--velvet)}
+.seal b{display:block;font-family:var(--display);font-size:2rem;letter-spacing:0;line-height:1}
+details{border-top:1px solid rgba(184,149,92,.45);padding:18px 0}
+details:last-of-type{border-bottom:1px solid rgba(184,149,92,.45)}
+summary{cursor:pointer;font-family:var(--display);font-size:1.35rem;font-weight:500;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--gold);font-size:1.4rem}
+details[open] summary::after{content:"–"}
+summary:focus-visible{outline:1px solid var(--gold);outline-offset:4px}
+details p{margin-top:10px;color:var(--muted)}
+
+/* FINAL */
+.final{text-align:center}
+.final .wrap{display:grid;gap:18px;justify-items:center}
+.final h2{max-width:18ch}
+footer{background:var(--ink);color:var(--on-dark-muted);font-size:.85rem;padding-block:34px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+footer a{color:var(--gold-soft)}
+
+@media (max-width:860px){
+  .year,.split,.prof,.invest{grid-template-columns:1fr}
+  .programme{grid-template-columns:1fr}
+  .for{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr 1fr}
+  .gallery .tall{grid-row:auto;grid-column:span 2}
+  .split.rev .img{order:-1}
+  .months{grid-template-columns:repeat(4,1fr)}
+}
+@media (max-width:480px){
+  body{font-size:16px}
+  .stats{grid-template-columns:1fr 1fr 1fr;gap:10px}
+  .stats b{font-size:2rem}
+  .guar{flex-direction:column;text-align:center}
+  .btn{padding:16px 22px;letter-spacing:.12em}
+}
+@media (prefers-reduced-motion:no-preference){
+  .hero .frame{animation:rise 1.1s ease-out both}
+  @keyframes rise{from{transform:translateY(14px)}to{transform:none}}
+}
+
+.hero .sub-h{font-family:var(--display);font-size:clamp(1.3rem,2.4vw,1.7rem);color:var(--gold-soft);margin:-8px 0 18px}
+.hero .start{border:1px solid rgba(184,149,92,.6);padding:16px 20px;margin:28px 0 28px;max-width:520px;font-family:var(--display);font-size:1.5rem;color:var(--ivory);line-height:1.3}
+.hero .start b{display:block;font-family:var(--caps);font-weight:400;font-size:.7rem;letter-spacing:.22em;color:var(--gold);margin-bottom:6px}
+.hero .start em{display:block;font-style:italic;color:var(--gold-soft);font-size:1.2rem;margin-top:4px}
+.wa{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.3);z-index:50}
+.wa svg{width:30px;height:30px;fill:#fff}
+body{margin:0}
+</style>
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1273662791544287');fbq('track','PageView');fbq('track','ViewContent',{content_name:'Método Ballet Online - Formação Anual',value:797,currency:'BRL'});
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1273662791544287&ev=PageView&noscript=1"/></noscript>
+</head><body>
+<header class="hero">
+  <div class="bg" role="img" aria-label="Turma de alunas adultas dançando no palco"></div>
+  <div class="wrap">
+    <div class="frame">
+      <p class="eyebrow">Método Ballet Online · por Le Sartori</p>
+      <h1>Comece 2027 realizando <em>um sonho antigo</em></h1>
+      <p class="sub-h">Formação anual em ballet clássico para mulheres adultas</p>
+      <p class="lede">Um ano inteiro de ballet, do primeiro plié ao palco. Sem experiência, 100% online, com o acompanhamento da Prof. Le Sartori.</p>
+            <div class="start"><b>Turma 2027 · aula inaugural ao vivo</b>Segunda, 21/12, às 20h <em>Ainda dá tempo de você entrar.</em></div>
+      <div class="ctas">
+        <a class="btn ck" href="https://pay.hotmart.com/D108357517N?off=14p2ahn3&amp;checkoutMode=10" target="_blank" rel="noopener">Quero minha vaga na Turma 2027</a>
+        <a class="btn ghost" href="#programa">Ver o programa</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap year">
+    <div class="copy">
+      <p class="eyebrow">Não é um curso. É um ano.</p>
+      <h2>Doze meses de formação, <em>com uma professora ao seu lado</em></h2>
+      <p>Ballet clássico não se aprende em um fim de semana. Por isso o Método é uma formação anual: você evolui passo a passo, com aulas ao vivo a cada 15 dias, conteúdo gravado para treinar em casa e a orientação de quem ensina ballet há mais de 15 anos.</p>
+      <p class="muted">Cada etapa prepara a próxima: postura e teoria, depois a barra, o centro, o fortalecimento, a preparação para as pontas e, por fim, o palco.</p>
+    </div>
+    <div class="calendar" aria-label="Calendário do ano de formação">
+      <div class="head"><span>Turma 2027</span><span>Jan — Dez</span></div>
+      <div class="months">
+        <div class="m">Jan<i><b></b><b></b></i></div><div class="m">Fev<i><b></b><b></b></i></div><div class="m">Mar<i><b></b><b></b></i></div>
+        <div class="m">Abr<i><b></b><b></b></i></div><div class="m">Mai<i><b></b><b></b></i></div><div class="m">Jun<i><b></b><b></b></i></div>
+        <div class="m">Jul<i><b></b><b></b></i></div><div class="m">Ago<i><b></b><b></b></i></div><div class="m">Set<i><b></b><b></b></i></div>
+        <div class="m">Out<i><b></b><b></b></i></div><div class="m">Nov<i><b></b><b></b></i></div><div class="m">Dez<i><b></b><b></b></i></div>
+      </div>
+      <div class="legend"><span><b></b> aula ao vivo com a Prof. Le Sartori</span><span>+ conteúdo gravado todos os dias</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="programa">
+  <div class="wrap">
+    <div class="programme-head">
+      <p class="eyebrow">O programa</p>
+      <h2>Tudo o que a sua formação inclui</h2>
+      <p class="muted">Uma formação completa, pensada para mulheres adultas que começam do zero.</p>
+    </div>
+    <div class="programme">
+      <div class="item"><span class="n">I</span><div><h3>Aulas ao vivo a cada 15 dias</h3><p>Encontros com a Prof. Le Sartori para tirar dúvidas, corrigir e avançar juntas.</p></div></div>
+      <div class="item"><span class="n">II</span><div><h3>Aulas gravadas para treinar em casa</h3><p>Barra e centro para praticar no seu horário, quantas vezes quiser.</p></div></div>
+      <div class="item"><span class="n">III</span><div><h3>Teoria do ballet clássico</h3><p>Os nomes, as posições e o porquê de cada movimento. Entender a teoria é o que faz a prática acontecer.</p></div></div>
+      <div class="item"><span class="n">IV</span><div><h3>Fortalecimento</h3><p>Aulas para construir a força que o ballet pede, com segurança.</p></div></div>
+      <div class="item"><span class="n">V</span><div><h3>Alongamento</h3><p>Flexibilidade trabalhada aos poucos, sem se machucar.</p></div></div>
+      <div class="item"><span class="n">VI</span><div><h3>Postura e desenvolvimento</h3><p>A elegância do ballet levada para o seu dia a dia.</p></div></div>
+      <div class="item"><span class="n">VII</span><div><h3>Preparação para as pontas</h3><p>Acompanhamento para subir nas pontas com consciência, no momento certo.</p></div></div>
+      <div class="item"><span class="n">VIII</span><div><h3>Orientação para o palco</h3><p>Como se preparar para dançar e se apresentar.</p></div></div>
+      <div class="item"><span class="n">IX</span><div><h3>O coque de bailarina</h3><p>Dicas de como fazer o coque do ballet clássico, do jeito certo.</p></div></div>
+      <div class="item"><span class="n">X</span><div><h3>Eventos presenciais</h3><p>Oportunidade de participar de eventos presenciais, de acordo com a disponibilidade.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="gallery">
+      <figure class="tall"><img src="https://lh3.googleusercontent.com/d/13O1iZsmcxYWKkmLNetZiZJdsZqX_hGTk" alt="Aluna adulta na barra, em retiré" loading="lazy"><figcaption>Na barra</figcaption></figure>
+      <figure><img src="https://lh3.googleusercontent.com/d/1tO-lOFR2CFRFJtglmDhibS2M7bVEQbKO" alt="Aluna adulta em arabesque" loading="lazy"><figcaption>Arabesque</figcaption></figure>
+      <figure><img src="https://lh3.googleusercontent.com/d/1DbtloqamF0QQDRp7z8J9iKgQ5UZmWzDA" alt="Turma adulta em croisé" loading="lazy"><figcaption>Croisé</figcaption></figure>
+      <figure style="grid-column:span 2"><img src="https://lh3.googleusercontent.com/d/1XOYH-qU6QFmDBBpAhJb0HN7x6A-idTVg" alt="Turma de alunas adultas sorrindo na sala de aula" loading="lazy" style="aspect-ratio:16/8"><figcaption>Turma adulta</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap split rev">
+    <div class="copy">
+      <p class="eyebrow">As pontas</p>
+      <h2>O sonho das sapatilhas de ponta, <em>com acompanhamento</em></h2>
+      <p>Subir nas pontas exige preparo. Durante a formação, você fortalece, aprende a técnica e é acompanhada pela Prof. Le Sartori até estar pronta, no seu tempo e com segurança.</p>
+    </div>
+    <div class="img"><img src="https://lh3.googleusercontent.com/d/10odj4LYw1mYDME8z3Raabr4r3YnhhtOJ" alt="Bailarina amarrando as fitas da sapatilha de ponta" loading="lazy"></div>
+  </div>
+</section>
+
+<div class="stage">
+  <img src="https://lh3.googleusercontent.com/d/14HyHNOQhM44bgoiGKVGmFQF8y1FGJBRS" alt="Turma de alunas adultas dançando no palco" loading="lazy">
+  <div class="cap"><div class="wrap">
+    <p class="eyebrow">O palco</p>
+    <h2>Do primeiro plié à sua primeira apresentação</h2>
+    <p class="muted" style="color:var(--on-dark-muted);max-width:56ch">Orientação para dançar no palco e oportunidade de participar de eventos presenciais, de acordo com a disponibilidade.</p>
+  </div></div>
+</div>
+
+<section>
+  <div class="wrap prof">
+    <div class="portrait"><img src="https://lh3.googleusercontent.com/d/1cWlh5T-1SSYF1cJa2jPUj8aT2kYAqL5_" alt="Prof. Le Sartori segurando sapatilhas de ponta" loading="lazy"></div>
+    <div class="copy">
+      <p class="eyebrow">A professora</p>
+      <h2>Prof. Le Sartori</h2>
+      <p>Bailarina há cerca de 30 anos e professora há mais de 15, a Prof. Le Sartori forma alunas adultas do 1º ao 5º ano de ballet clássico. Seu método já foi aplicado com mais de 200 alunas.</p>
+      <p class="muted">Agora, a mesma formação chega até você, onde você estiver, 100% online.</p>
+      <div class="stats">
+        <div><b>30</b><span>anos de ballet</span></div>
+        <div><b>15+</b><span>anos ensinando</span></div>
+        <div><b>200+</b><span>alunas</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--paper)">
+  <div class="wrap">
+    <div class="programme-head">
+      <p class="eyebrow">Para quem é</p>
+      <h2>Para a mulher que guardou esse sonho</h2>
+    </div>
+    <div class="for">
+      <div><h3>Nunca fez ballet</h3><p class="muted">A formação começa do zero, com explicação de cada passo.</p></div>
+      <div><h3>Quer voltar a dançar</h3><p class="muted">Para quem fez ballet na infância e sente falta.</p></div>
+      <div><h3>Tem uma rotina cheia</h3><p class="muted">Aulas gravadas no seu horário e ao vivo a cada 15 dias, sem sair de casa.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="investimento">
+  <div class="wrap invest">
+    <div>
+      <p class="eyebrow">O investimento</p>
+      <h2 style="margin:14px 0 8px">Um ano inteiro de ballet clássico</h2>
+      <ul class="stack">
+        <li><span>Aulas ao vivo a cada 15 dias, durante 12 meses</span><span>Incluído</span></li>
+        <li><span>Aulas gravadas para treinar em casa</span><span>Incluído</span></li>
+        <li><span>Teoria do ballet clássico</span><span>Incluído</span></li>
+        <li><span>Fortalecimento, alongamento e postura</span><span>Incluído</span></li>
+        <li><span>Preparação para as pontas</span><span>Incluído</span></li>
+        <li><span>Orientação para o palco</span><span>Incluído</span></li>
+        <li><span>Eventos presenciais, conforme disponibilidade</span><span>Oportunidade</span></li>
+      </ul>
+    </div>
+    <div class="ticket">
+      <p class="day">Formação anual · Turma 2027 · início 21/12</p>
+      <p class="de">de R$ 897</p>
+      <p class="price"><small>12x de</small> R$ 66,42</p>
+      <p class="vista">ou R$ 797 à vista</p>
+      <p class="muted">Menos de R$ 2,20 por dia para ter um ano inteiro de ballet.</p>
+      <a class="btn ck" href="https://pay.hotmart.com/D108357517N?off=14p2ahn3&amp;checkoutMode=10" target="_blank" rel="noopener">Garantir minha vaga<small>Pagamento seguro pela Hotmart</small></a>
+      <p class="safe">7 dias de garantia · Acesso por 12 meses</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <div class="guar">
+      <div class="seal"><span><b>7</b>dias de<br>garantia</span></div>
+      <p>Se nos primeiros 7 dias você sentir que a formação não é para você, devolvemos todo o seu dinheiro pela própria Hotmart. Sem perguntas.</p>
+    </div>
+    <p class="eyebrow" style="margin-bottom:16px">Perguntas frequentes</p>
+    <details><summary>Preciso ter feito ballet antes?</summary><p>Não. A formação foi pensada para mulheres adultas que começam do zero.</p></details>
+    <details><summary>As aulas são presenciais?</summary><p>Não. A formação é 100% online: você faz tudo da sua casa. Os eventos presenciais são uma oportunidade opcional, de acordo com a disponibilidade.</p></details>
+    <details><summary>É um curso gravado?</summary><p>É mais do que isso. É um ano de formação, com aulas ao vivo a cada 15 dias com a Prof. Le Sartori e conteúdo gravado para você treinar entre uma aula e outra.</p></details>
+    <details><summary>Quando começa?</summary><p>A Turma 2027 começa com a aula inaugural ao vivo na segunda-feira, 21/12, às 20h (horário de Brasília). Depois, as aulas ao vivo acontecem a cada 15 dias, e as aulas gravadas ficam liberadas para você treinar em casa.</p></details>
+    <details><summary>Por quanto tempo tenho acesso?</summary><p>Você tem 12 meses de formação, com acesso às aulas durante todo esse período.</p></details>
+    <details><summary>Vou conseguir subir nas pontas?</summary><p>A formação inclui a preparação e o acompanhamento para as pontas. Cada aluna sobe quando estiver pronta, com segurança.</p></details>
+    <details><summary>Do que eu preciso para as aulas?</summary><p>Um espaço livre, uma cadeira firme ou bancada para servir de barra, roupa confortável e vontade de dançar.</p></details>
+  </div>
+</section>
+
+<section class="dark final">
+  <div class="wrap">
+    <div class="rule" style="width:min(320px,80%)"><span>MMXXVII</span></div>
+    <h2>Que tal começar o ano novo <em>realizando um sonho antigo?</em></h2>
+    <p class="muted">Aula inaugural ao vivo: segunda, 21/12, às 20h.</p>
+    <p class="muted" style="max-width:52ch">Formação em ballet clássico para mulheres adultas, 100% online, com a Prof. Le Sartori.</p>
+    <a class="btn ck" href="https://pay.hotmart.com/D108357517N?off=14p2ahn3&amp;checkoutMode=10" target="_blank" rel="noopener">Quero minha vaga<small>12x de R$ 66,42 ou R$ 797 à vista</small></a>
+    <p class="muted" style="font-size:.9rem">Dúvidas? Fale com a Prof. Le no WhatsApp: (13) 97418-9463</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Método Ballet Online por Le Sartori · Formação anual em ballet clássico</span>
+    <span><a href="https://wa.me/5513974189463" target="_blank" rel="noopener">WhatsApp (13) 97418-9463</a></span>
+  </div>
+</footer>
+<a class="wa" href="https://wa.me/5513974189463?text=Ol%C3%A1%2C%20Prof.%20Le!%20Quero%20saber%20mais%20sobre%20a%20Forma%C3%A7%C3%A3o%20em%20Ballet%20Cl%C3%A1ssico%20Online." target="_blank" rel="noopener" aria-label="Fale no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.9 1.5 5.9 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.6-1.5-3.5-1.5-5.4C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.1 16 26.1zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.4 1.4.6 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+<script>document.querySelectorAll('a.ck').forEach(a=>a.addEventListener('click',()=>{try{fbq('track','InitiateCheckout',{value:797,currency:'BRL'})}catch(e){}}));document.querySelector('a.wa').addEventListener('click',()=>{try{fbq('track','Contact')}catch(e){}});</script>
+</body></html>
