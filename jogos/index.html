@@ -18,10 +18,7 @@ h1,h2,h3{font-family:'Cormorant Garamond',serif;line-height:1.05;margin:0}
 .eyebrow{text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:800;color:var(--gold);margin:0 0 8px}
 .hero h1{font-size:clamp(40px,7vw,68px);color:var(--ink)}.hero h1 i{color:var(--rose)}
 .hero p.sub{font-size:clamp(17px,2.4vw,21px);max-width:720px;margin:16px auto 24px}
-.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:720px;margin:0 auto}
-.duo a{display:flex;flex-direction:column;align-items:center;gap:6px;background:#fff;border:2px solid var(--gold);border-radius:18px;padding:14px;text-decoration:none;color:var(--ink)}
-.duo img{width:120px;height:120px;object-fit:cover;object-position:center 25%;border-radius:50%;border:3px solid var(--gold)}
-.duo b{font-family:'Cormorant Garamond',serif;font-size:28px}.duo span{font-size:14px;font-weight:700}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:860px;margin:0 auto}.hc{background:#fff;border:2px solid var(--c);border-radius:22px;padding:14px;display:flex;flex-direction:column;align-items:center;gap:8px;box-shadow:0 10px 26px rgba(60,40,20,.12)}.hc img{border-radius:12px;width:100%}.hc>b{font-family:'Cormorant Garamond',serif;font-size:34px;color:var(--c);line-height:1}.hc small{font-size:14px}.hc .pr{align-items:center;margin:2px 0 4px}.hc .btn{width:100%}.ver{font-size:14px;font-weight:700;color:var(--c)}
 .seal{display:inline-block;margin-top:22px;background:var(--gold);color:#fff;border-radius:999px;padding:10px 22px;font-weight:800;letter-spacing:.5px}
 .pains{background:#fff;border-top:1px solid #B8893A55;border-bottom:1px solid #B8893A55;padding:36px 0}
 .pains h2{text-align:center;font-size:clamp(30px,4.5vw,44px);margin-bottom:20px}
@@ -51,14 +48,23 @@ details{background:#fff;border:1px solid #B8893A55;border-radius:14px;padding:14
 footer{text-align:center;padding:30px 20px 110px;font-size:14px;color:#6b5d52}footer a{color:var(--rose)}
 .bar{position:fixed;left:0;right:0;bottom:0;background:#fffdf8f2;backdrop-filter:blur(6px);border-top:1px solid #B8893A77;padding:10px;display:flex;gap:10px;justify-content:center;z-index:9}
 .bar a{flex:1;max-width:260px;text-align:center;color:#fff;text-decoration:none;font-weight:800;padding:13px 8px;border-radius:12px;font-size:15px}
-@media (max-width:720px){.combo,.adult .wrap{grid-template-columns:1fr}.duo b{font-size:22px}.duo img{width:90px;height:90px}}
+@media (max-width:720px){.bar a{font-size:13px;white-space:nowrap;padding:13px 4px}.combo,.adult .wrap{grid-template-columns:1fr}.duo{grid-template-columns:1fr}}
 </style></head><body>
 <header class="top"><img src="img/logo.png" alt="Le Sartori" width="320" height="117"><a href="#coppelia">Ver os kits ↓</a></header>
 <section class="hero"><div class="wrap"><p class="eyebrow">Para professoras de ballet</p>
 <h1>Sua aluna <i>interessada</i> do começo ao fim da aula</h1>
 <p class="sub">Kits de jogos educativos de repertório para ensinar passos e história brincando: aulas mais dinâmicas, com propósito e de ballet de verdade, para baby class, infantil e adulto.</p>
-<div class="duo"><a href="#coppelia"><img src="img/swanilda.jpg" alt="Coppélia" width="600" height="600"><b>Coppélia</b><span>ver os kits →</span></a>
-<a href="#esmeralda"><img src="img/esmeralda.jpg" alt="Esmeralda" width="600" height="600"><b>Esmeralda</b><span>ver os kits →</span></a></div>
+<div class="duo"><div class="hc" style="--c:#9E1E4C"><span class="tag" style="background:#9E1E4C">Combo 3 kits · Coppélia</span>
+<img src="img/coppelia-combo-completo.jpg" alt="Combo Coppélia" width="720" height="720">
+<b>Coppélia</b><small>Baby + Infantil + Adulto · 9 jogos + 5 desenhos para colorir</small>
+<div class="pr"><span>de <s>R$ 29,70</s> por</span><b>R$ 27</b></div>
+<a class="btn big" style="--c:#9E1E4C" href="https://pay.hotmart.com/Y108932839O?checkoutMode=10" data-v="27" data-n="Combo Coppélia">Quero o combo</a>
+<a class="ver" href="#coppelia">ou ver os kits separados ↓</a></div><div class="hc" style="--c:#1E5B45"><span class="tag" style="background:#1E5B45">Combo 3 kits · Esmeralda</span>
+<img src="img/esmeralda-combo-completo.jpg" alt="Combo Esmeralda" width="720" height="720">
+<b>Esmeralda</b><small>Baby + Infantil + Adulto · 9 jogos + 5 desenhos para colorir</small>
+<div class="pr"><span>de <s>R$ 29,70</s> por</span><b>R$ 27</b></div>
+<a class="btn big" style="--c:#1E5B45" href="https://pay.hotmart.com/R108932945L?checkoutMode=10" data-v="27" data-n="Combo Esmeralda">Quero o combo</a>
+<a class="ver" href="#esmeralda">ou ver os kits separados ↓</a></div></div>
 <div class="seal">Nada inventado · tudo testado em sala</div></div></section>
 <section class="pains"><div class="wrap"><h2>Feito para a sua sala de aula</h2><div class="grid4">
 <div><b>Aulas mais dinâmicas</b>Jogos rápidos de montar, para usar entre os exercícios.</div>
@@ -124,6 +130,6 @@ footer{text-align:center;padding:30px 20px 110px;font-size:14px;color:#6b5d52}fo
 <details><summary>Qual kit é para a minha turma?</summary><p>Baby: 3 a 6 anos. Infantil: 7 a 10 anos. Adulto: turmas de ballet adulto. Se você dá aula para várias idades, o combo sai mais em conta.</p></details>
 <details><summary>Tem garantia?</summary><p>Sim, 7 dias de garantia pela Hotmart.</p></details></div></section>
 <footer><img src="img/logo.png" alt="Le Sartori" style="width:110px;margin:0 auto 8px" width="320" height="117">Uma criação de Le Sartori · <a href="https://www.instagram.com/prof.lesartori/">@prof.lesartori</a> · <a href="https://wa.me/5513974189463">WhatsApp</a><br><a href="https://lesartori.com.br">lesartori.com.br</a></footer>
-<nav class="bar"><a style="background:var(--rose)" href="https://pay.hotmart.com/Y108932839O?checkoutMode=10" data-v="27" data-n="Combo Coppélia">Combo Coppélia R$ 27</a><a style="background:var(--emer)" href="https://pay.hotmart.com/R108932945L?checkoutMode=10" data-v="27" data-n="Combo Esmeralda">Combo Esmeralda R$ 27</a></nav>
+<nav class="bar"><a style="background:var(--rose)" href="https://pay.hotmart.com/Y108932839O?checkoutMode=10" data-v="27" data-n="Combo Coppélia">Combo Coppélia · R$ 27</a><a style="background:var(--emer)" href="https://pay.hotmart.com/R108932945L?checkoutMode=10" data-v="27" data-n="Combo Esmeralda">Combo Esmeralda · R$ 27</a></nav>
 <script>document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach(a=>{a.addEventListener('click',()=>{try{fbq('track','InitiateCheckout',{value:parseFloat(a.dataset.v),currency:'BRL',content_name:a.dataset.n})}catch(e){}});const u=new URL(a.href);const q=new URLSearchParams(location.search);['utm_source','utm_medium','utm_campaign','utm_content','src','sck'].forEach(k=>{if(q.get(k))u.searchParams.set(k,q.get(k))});a.href=u.toString()});</script>
 </body></html>
